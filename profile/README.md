@@ -1,17 +1,21 @@
 <div align="center">
 
-<a href="https://elasticemail.com"><img src="https://raw.githubusercontent.com/ElasticEmail/.github/main/profile/hero.jpg" alt="Elastic Email: Email API, SMTP, marketing tools and developer infrastructure" width="100%" /></a>
+<a href="https://elasticemail.com"><img src="https://raw.githubusercontent.com/ElasticEmail/.github/main/profile/hero.jpg" alt="Elastic Email: Email API, SMTP, marketing tools and a shared inbox for teams" width="100%" /></a>
 
-### Email API and SMTP for developers. Clone a starter, add your API key, send a real email in five minutes.
+### Send email from your code with the Email API, and answer it as a team with Inbox.
 
-[![API docs](https://img.shields.io/badge/API-v4%20docs-0A7BBB)](https://elasticemail.com/developers/api-documentation/rest-api)
+[![Email API](https://img.shields.io/badge/Email%20API-v4-0A7BBB)](https://elasticemail.com/developers/api-documentation/rest-api)
+[![Inbox API](https://img.shields.io/badge/Inbox%20API-v1-38B673)](https://api.inbox.elasticemail.com/v1/openapi.json)
+[![SDKs](https://img.shields.io/badge/SDKs-12%20languages-0A7BBB)](#sdks)
+[![MCP](https://img.shields.io/badge/MCP-compatible-5A45FF)](#ai-agents)
 [![Examples](https://img.shields.io/github/stars/ElasticEmail/elasticemail-examples?logo=github&label=examples)](https://github.com/ElasticEmail/elasticemail-examples)
 [![X (Twitter)](https://img.shields.io/badge/follow-%40Elastic__Email-000000?logo=x)](https://x.com/Elastic_Email)
 
-[Starters](#start-from-a-working-project) •
-[SDKs](#official-sdks) •
-[Tools](#tools-and-integrations) •
+[Email API](#email-api) •
+[Inbox](#inbox) •
+[SDKs](#sdks) •
 [AI agents](#ai-agents) •
+[Tools](#tools-and-integrations) •
 [Blog](#from-the-blog) •
 [Support](#support)
 
@@ -19,7 +23,19 @@
 
 ---
 
-## Start from a working project
+## What we build
+
+**[Email API](#email-api)** sends email for your app: password resets, receipts, notifications and marketing campaigns, over a REST API or SMTP, with delivery statistics and events for every message.
+
+**[Inbox](#inbox)** is a shared inbox for teams. Email to support@ or sales@ arrives in one place together with live chat and SMS, and the team assigns, answers and closes each conversation. Its API lets your own code do the same work.
+
+Both come with official SDKs in the same 12 languages, runnable examples and an MCP server for AI assistants.
+
+## Email API
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ElasticEmail/.github/main/profile/email-api-quickstart.gif" alt="Sending a transactional email and loading delivery statistics with the Elastic Email Python SDK" width="820" />
+</p>
 
 Pick one, clone it, run it. Each starter sends a real email on the first run and is a complete app you can build on.
 
@@ -94,24 +110,52 @@ curl -X POST https://api.elasticemail.com/v4/emails/transactional \
 
 </details>
 
-## Official SDKs
+## Inbox
 
-Every SDK wraps the same [REST API v4](https://elasticemail.com/developers/api-documentation/rest-api), so the same endpoints and models are available in every language.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ElasticEmail/.github/main/profile/inbox-quickstart.gif" alt="Listing open conversations and sending an email with the Elastic Email Inbox Python SDK" width="820" />
+</p>
 
-| Language | Repository | Install | Package |
-|---|---|---|---|
-| **C# / .NET** | [elasticemail-csharp](https://github.com/ElasticEmail/elasticemail-csharp) | `dotnet add package ElasticEmail` | [![NuGet](https://img.shields.io/nuget/v/ElasticEmail?logo=nuget&label=&color=004880)](https://www.nuget.org/packages/ElasticEmail) |
-| **PHP** | [elasticemail-php](https://github.com/ElasticEmail/elasticemail-php) | `composer require elasticemail/elasticemail-php` | [![Packagist](https://img.shields.io/packagist/v/elasticemail/elasticemail-php?logo=packagist&logoColor=white&label=&color=F28D1A)](https://packagist.org/packages/elasticemail/elasticemail-php) |
-| **Python** | [elasticemail-python](https://github.com/ElasticEmail/elasticemail-python) | `pip install ElasticEmail` | [![PyPI](https://img.shields.io/pypi/v/ElasticEmail?logo=pypi&logoColor=white&label=&color=3775A9)](https://pypi.org/project/ElasticEmail/) |
-| **JavaScript / Node.js** | [elasticemail-js](https://github.com/ElasticEmail/elasticemail-js) | `npm install @elasticemail/elasticemail-client` | [![npm](https://img.shields.io/npm/v/@elasticemail/elasticemail-client?logo=npm&label=&color=CB3837)](https://www.npmjs.com/package/@elasticemail/elasticemail-client) |
-| **TypeScript (axios)** | [elasticemail-ts-axios](https://github.com/ElasticEmail/elasticemail-ts-axios) | `npm install @elasticemail/elasticemail-client-ts-axios` | [![npm](https://img.shields.io/npm/v/@elasticemail/elasticemail-client-ts-axios?logo=npm&label=&color=CB3837)](https://www.npmjs.com/package/@elasticemail/elasticemail-client-ts-axios) |
-| **Angular** | [elasticemail-ts-angular](https://github.com/ElasticEmail/elasticemail-ts-angular) | `npm install @elasticemail/elasticemail-client-ts-angular` | [![npm](https://img.shields.io/npm/v/@elasticemail/elasticemail-client-ts-angular?logo=npm&label=&color=CB3837)](https://www.npmjs.com/package/@elasticemail/elasticemail-client-ts-angular) |
-| **Java** | [elasticemail-java](https://github.com/ElasticEmail/elasticemail-java) | Maven / Gradle, see README | [![Release](https://img.shields.io/github/v/release/ElasticEmail/elasticemail-java?logo=github&label=)](https://github.com/ElasticEmail/elasticemail-java/releases) |
-| **Go** | [elasticemail-go](https://github.com/ElasticEmail/elasticemail-go) | `go get github.com/elasticemail/elasticemail-go/v4@latest` | [![Release](https://img.shields.io/github/v/release/ElasticEmail/elasticemail-go?logo=github&label=)](https://github.com/ElasticEmail/elasticemail-go/releases) |
-| **Ruby** | [elasticemail-ruby](https://github.com/ElasticEmail/elasticemail-ruby) | `gem install ElasticEmail` | [![RubyGems](https://img.shields.io/gem/v/ElasticEmail?logo=rubygems&logoColor=white&label=&color=E9573F)](https://rubygems.org/gems/ElasticEmail) |
-| **Rust** | [elasticemail-rust](https://github.com/ElasticEmail/elasticemail-rust) | `cargo add ElasticEmail` | [![crates.io](https://img.shields.io/crates/v/ElasticEmail?logo=rust&label=&color=DEA584)](https://crates.io/crates/ElasticEmail) |
-| **Perl** | [elasticemail-perl](https://github.com/ElasticEmail/elasticemail-perl) | `cpanm --installdeps .` | [![Release](https://img.shields.io/github/v/release/ElasticEmail/elasticemail-perl?logo=github&label=)](https://github.com/ElasticEmail/elasticemail-perl/releases) |
-| **Bash** | [elasticemail-bash](https://github.com/ElasticEmail/elasticemail-bash) | Clone the repo, see README | [![Release](https://img.shields.io/github/v/release/ElasticEmail/elasticemail-bash?logo=github&label=)](https://github.com/ElasticEmail/elasticemail-bash/releases) |
+[elasticemail-inbox-examples](https://github.com/ElasticEmail/elasticemail-inbox-examples) has 12 examples in each of the 12 SDK languages: list open conversations, reply and add a note, send email, assign and close conversations in bulk, search, receive signed webhooks and follow the event feed.
+
+You need an Inbox API key, which an Inbox admin creates in [Settings → API keys](https://inbox.elasticemail.com/dashboard/settings/apikeys).
+
+```bash
+git clone https://github.com/ElasticEmail/elasticemail-inbox-examples.git
+cd elasticemail-inbox-examples/python
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+
+export INBOX_API_KEY=cdk_live_...
+python3 listInboxes.py
+```
+
+## SDKs
+
+Each SDK is generated from its API's OpenAPI document, so every endpoint and model is available in every language. Install commands and examples are in each repository.
+
+| Language | Email API ([REST v4](https://elasticemail.com/developers/api-documentation/rest-api)) | Inbox ([API v1](https://api.inbox.elasticemail.com/v1/openapi.json)) |
+|---|---|---|
+| **C# / .NET** | [elasticemail-csharp](https://github.com/ElasticEmail/elasticemail-csharp) [![NuGet](https://img.shields.io/nuget/v/ElasticEmail?logo=nuget&label=&color=004880)](https://www.nuget.org/packages/ElasticEmail) | [elasticemail-inbox-csharp](https://github.com/ElasticEmail/elasticemail-inbox-csharp) [![NuGet](https://img.shields.io/nuget/v/ElasticEmail.Inbox?logo=nuget&label=&color=004880)](https://www.nuget.org/packages/ElasticEmail.Inbox) |
+| **PHP** | [elasticemail-php](https://github.com/ElasticEmail/elasticemail-php) [![Packagist](https://img.shields.io/packagist/v/elasticemail/elasticemail-php?logo=packagist&logoColor=white&label=&color=F28D1A)](https://packagist.org/packages/elasticemail/elasticemail-php) | [elasticemail-inbox-php](https://github.com/ElasticEmail/elasticemail-inbox-php) [![Packagist](https://img.shields.io/packagist/v/elasticemail/elasticemail-inbox-php?logo=packagist&logoColor=white&label=&color=F28D1A)](https://packagist.org/packages/elasticemail/elasticemail-inbox-php) |
+| **Python** | [elasticemail-python](https://github.com/ElasticEmail/elasticemail-python) [![PyPI](https://img.shields.io/pypi/v/ElasticEmail?logo=pypi&logoColor=white&label=&color=3775A9)](https://pypi.org/project/ElasticEmail/) | [elasticemail-inbox-python](https://github.com/ElasticEmail/elasticemail-inbox-python) [![PyPI](https://img.shields.io/pypi/v/ElasticEmailInbox?logo=pypi&logoColor=white&label=&color=3775A9)](https://pypi.org/project/ElasticEmailInbox/) |
+| **JavaScript / Node.js** | [elasticemail-js](https://github.com/ElasticEmail/elasticemail-js) [![npm](https://img.shields.io/npm/v/@elasticemail/elasticemail-client?logo=npm&label=&color=CB3837)](https://www.npmjs.com/package/@elasticemail/elasticemail-client) | [elasticemail-inbox-js](https://github.com/ElasticEmail/elasticemail-inbox-js) [![npm](https://img.shields.io/npm/v/@elasticemail/elasticemail-inbox-client?logo=npm&label=&color=CB3837)](https://www.npmjs.com/package/@elasticemail/elasticemail-inbox-client) |
+| **TypeScript (axios)** | [elasticemail-ts-axios](https://github.com/ElasticEmail/elasticemail-ts-axios) [![npm](https://img.shields.io/npm/v/@elasticemail/elasticemail-client-ts-axios?logo=npm&label=&color=CB3837)](https://www.npmjs.com/package/@elasticemail/elasticemail-client-ts-axios) | [elasticemail-inbox-ts-axios](https://github.com/ElasticEmail/elasticemail-inbox-ts-axios) [![npm](https://img.shields.io/npm/v/@elasticemail/elasticemail-inbox-client-ts-axios?logo=npm&label=&color=CB3837)](https://www.npmjs.com/package/@elasticemail/elasticemail-inbox-client-ts-axios) |
+| **Angular** | [elasticemail-ts-angular](https://github.com/ElasticEmail/elasticemail-ts-angular) [![npm](https://img.shields.io/npm/v/@elasticemail/elasticemail-client-ts-angular?logo=npm&label=&color=CB3837)](https://www.npmjs.com/package/@elasticemail/elasticemail-client-ts-angular) | [elasticemail-inbox-ts-angular](https://github.com/ElasticEmail/elasticemail-inbox-ts-angular) [![npm](https://img.shields.io/npm/v/@elasticemail/elasticemail-inbox-client-ts-angular?logo=npm&label=&color=CB3837)](https://www.npmjs.com/package/@elasticemail/elasticemail-inbox-client-ts-angular) |
+| **Java** | [elasticemail-java](https://github.com/ElasticEmail/elasticemail-java) [![Maven](https://img.shields.io/maven-central/v/com.elasticemail/elasticemail?logo=apachemaven&label=&color=C71A36)](https://central.sonatype.com/artifact/com.elasticemail/elasticemail) | [elasticemail-inbox-java](https://github.com/ElasticEmail/elasticemail-inbox-java) [![Release](https://img.shields.io/github/v/release/ElasticEmail/elasticemail-inbox-java?logo=github&label=)](https://github.com/ElasticEmail/elasticemail-inbox-java/releases) |
+| **Go** | [elasticemail-go](https://github.com/ElasticEmail/elasticemail-go) [![Release](https://img.shields.io/github/v/release/ElasticEmail/elasticemail-go?logo=github&label=)](https://github.com/ElasticEmail/elasticemail-go/releases) | [elasticemail-inbox-go](https://github.com/ElasticEmail/elasticemail-inbox-go) [![Release](https://img.shields.io/github/v/release/ElasticEmail/elasticemail-inbox-go?logo=github&label=)](https://github.com/ElasticEmail/elasticemail-inbox-go/releases) |
+| **Ruby** | [elasticemail-ruby](https://github.com/ElasticEmail/elasticemail-ruby) [![RubyGems](https://img.shields.io/gem/v/ElasticEmail?logo=rubygems&logoColor=white&label=&color=E9573F)](https://rubygems.org/gems/ElasticEmail) | [elasticemail-inbox-ruby](https://github.com/ElasticEmail/elasticemail-inbox-ruby) [![RubyGems](https://img.shields.io/gem/v/ElasticEmailInbox?logo=rubygems&logoColor=white&label=&color=E9573F)](https://rubygems.org/gems/ElasticEmailInbox) |
+| **Rust** | [elasticemail-rust](https://github.com/ElasticEmail/elasticemail-rust) [![crates.io](https://img.shields.io/crates/v/ElasticEmail?logo=rust&label=&color=DEA584)](https://crates.io/crates/ElasticEmail) | [elasticemail-inbox-rust](https://github.com/ElasticEmail/elasticemail-inbox-rust) [![crates.io](https://img.shields.io/crates/v/ElasticEmailInbox?logo=rust&label=&color=DEA584)](https://crates.io/crates/ElasticEmailInbox) |
+| **Perl** | [elasticemail-perl](https://github.com/ElasticEmail/elasticemail-perl) [![Release](https://img.shields.io/github/v/release/ElasticEmail/elasticemail-perl?logo=github&label=)](https://github.com/ElasticEmail/elasticemail-perl/releases) | [elasticemail-inbox-perl](https://github.com/ElasticEmail/elasticemail-inbox-perl) [![Release](https://img.shields.io/github/v/release/ElasticEmail/elasticemail-inbox-perl?logo=github&label=)](https://github.com/ElasticEmail/elasticemail-inbox-perl/releases) |
+| **Bash** | [elasticemail-bash](https://github.com/ElasticEmail/elasticemail-bash) [![Release](https://img.shields.io/github/v/release/ElasticEmail/elasticemail-bash?logo=github&label=)](https://github.com/ElasticEmail/elasticemail-bash/releases) | [elasticemail-inbox-bash](https://github.com/ElasticEmail/elasticemail-inbox-bash) [![Release](https://img.shields.io/github/v/release/ElasticEmail/elasticemail-inbox-bash?logo=github&label=)](https://github.com/ElasticEmail/elasticemail-inbox-bash/releases) |
+
+## AI agents
+
+| Project | What it does |
+|---|---|
+| [**elasticemail-mcp-server**](https://github.com/ElasticEmail/elasticemail-mcp-server) | MCP server for the Email API: lets Claude, Cursor, VS Code and other assistants send email and manage contacts, lists, campaigns and templates. Hosted at `https://mcp.elasticemail.com`, or run it yourself. |
+| [**elasticemail-inbox-mcp**](https://github.com/ElasticEmail/elasticemail-inbox-mcp) | Hosted MCP server for Inbox: assistants read, answer and organize your team's shared inbox. Nothing to install: connect to `api.inbox.elasticemail.com/mcp`. |
+| [**elasticemail-skills**](https://github.com/ElasticEmail/elasticemail-skills) | Agent skills that teach coding assistants the Email API. `npx skills add ElasticEmail/elasticemail-skills` |
 
 ## Tools and integrations
 
@@ -120,13 +164,6 @@ Every SDK wraps the same [REST API v4](https://elasticemail.com/developers/api-d
 | [**elasticemail-cli**](https://github.com/ElasticEmail/elasticemail-cli) | Command-line tool for sending email and campaigns and managing templates, contacts and domains. `npm install -g elastic-email-cli` |
 | [**elasticemail-send-email-action**](https://github.com/ElasticEmail/elasticemail-send-email-action) | GitHub Action that sends email from a workflow, for example build reports or release notes. `uses: ElasticEmail/elasticemail-send-email-action@v1` |
 | [**elasticemail-mautic-mailer**](https://github.com/ElasticEmail/elasticemail-mautic-mailer) | Mautic plugin for sending campaigns, segment emails and transactional mail through Elastic Email. |
-
-## AI agents
-
-| Project | What it does |
-|---|---|
-| [**elasticemail-mcp-server**](https://github.com/ElasticEmail/elasticemail-mcp-server) | MCP server that lets AI agents (Claude, Cursor, VS Code and others) send email and work with your Elastic Email account. |
-| [**elasticemail-skills**](https://github.com/ElasticEmail/elasticemail-skills) | Agent skills that teach coding assistants the Elastic Email API. `npx skills add ElasticEmail/elasticemail-skills` |
 
 ## From the blog
 
@@ -138,10 +175,10 @@ More on the [Elastic Email blog](https://elasticemail.com/blog).
 ## Support
 
 > [!IMPORTANT]
-> The fastest way to get help is the **chat widget on [elasticemail.com](https://elasticemail.com)**. Our support team can help with your account, sending, deliverability and API questions.
+> The fastest way to get help is the **chat widget**: on [elasticemail.com](https://elasticemail.com) for the Email API, or in [Elastic Email Inbox](https://inbox.elasticemail.com) for Inbox. Our support team can help with your account, sending, deliverability and API questions.
 
-- 💬 [Chat with support](https://elasticemail.com) (preferred)
-- 📚 [API documentation](https://elasticemail.com/developers/api-documentation/rest-api)
+- 💬 Chat with support on [elasticemail.com](https://elasticemail.com) or in [Inbox](https://inbox.elasticemail.com) (preferred)
+- 📚 [Email API documentation](https://elasticemail.com/developers/api-documentation/rest-api) and the [Inbox OpenAPI document](https://api.inbox.elasticemail.com/v1/openapi.json)
 - 🐛 GitHub issues in the relevant repository, for bugs in that SDK or tool only
 - ✉️ [support@elasticemail.com](mailto:support@elasticemail.com)
 
